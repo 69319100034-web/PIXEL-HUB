@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIXEL HUB - ศูนย์รวมอุปกรณ์เทคโนโลยีและ Gadget ครบวงจร</title>
+  <!-- Google Fonts: Prompt สำหรับภาษาไทยและอังกฤษที่ทันสมัย -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo-link">
+        <img src="images/logo.png" alt="PIXEL HUB Logo" class="logo-img">
+      </a>
+
+      <!-- ปุ่ม Hamburger สำหรับมือถือ -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="เปิดเมนู">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">หน้าแรก</a></li>
+          <li><a href="#features" class="nav-link">จุดเด่นบริการ</a></li>
+          <li><a href="#products" class="nav-link">สินค้าแนะนำ</a></li>
+          <li><a href="#promotion" class="nav-link">โปรโมชั่น</a></li>
+          <li><a href="#contact" class="nav-link">ติดต่อเรา</a></li>
+        </ul>
+        <a href="#promotion" class="btn btn-primary nav-cta">ช้อปเลย</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-banner-wrapper">
+        <img src="images/banner.jpg" alt="PIXEL HUB แบนเนอร์อุปกรณ์เทคโนโลยีและ Gadget" class="hero-banner">
+      </div>
+      <div class="hero-content">
+        <span class="badge badge-violet">Tech • Gadget • Lifestyle</span>
+        <h1>ครบทุกไอเทม... ตอบโจทย์ทุกไลฟ์สไตล์</h1>
+        <p>รวมอุปกรณ์เทคโนโลยีและ Gadget เสริมประสิทธิภาพการทำงานและความบันเทิง ช้อปง่าย ได้ของไว ทั้งหน้าร้านและออนไลน์</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">สั่งซื้อสินค้า</a>
+          <a href="#promotion" class="btn btn-outline">ดูโปรโมชั่นพิเศษ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Features Section (ใช้ไอคอนทั้ง 5 ไฟล์) -->
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">WHY CHOOSE US</span>
+        <h2>ทำไมต้องเลือก <span class="text-cyan">PIXEL HUB</span></h2>
+        <p>ยกระดับการทำงานและความบันเทิงของคุณด้วยบริการและสินค้าที่คัดสรรมาเพื่อคุณโดยเฉพาะ</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon_home.png" alt="หน้าร้านและออนไลน์">
+          </div>
+          <h3>ช้อปง่ายทั้งหน้าร้านและออนไลน์</h3>
+          <p>เลือกซื้อสะดวกทุกช่องทาง พร้อมบริการจัดส่งด่วนทั่วประเทศ ได้ของไวทันใจ</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon_products.png" alt="สินค้าครบครัน">
+          </div>
+          <h3>รวม Gadget ครบจบในที่เดียว</h3>
+          <p>คัดสรรสมาร์ทโฟน หูฟัง สมาร์ทวอทช์ และอุปกรณ์เสริมสำหรับทำงานและความบันเทิง</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon_features.png" alt="เทคโนโลยีทันสมัย">
+          </div>
+          <h3>คัดสรรสเปกคุ้มค่า ทันสมัย</h3>
+          <p>อัปเดตสินค้าไอทีรุ่นใหม่ล่าสุด พร้อมรับประกันคุณภาพสินค้าทุกชิ้น</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon_promotion.png" alt="โปรโมชั่นสุดคุ้ม">
+          </div>
+          <h3>ดีลพิเศษและของแถมจัดเต็ม</h3>
+          <p>มอบความคุ้มค่าด้วยโปรโมชั่นส่วนลดและชุดของแถมสุดพิเศษประจำเดือน</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon_contact.png" alt="ดูแลหลังการขาย">
+          </div>
+          <h3>ทีมงานให้คำปรึกษาใกล้ชิด</h3>
+          <p>สอบถามข้อมูลหรือขอคำแนะนำในการเลือกใช้อุปกรณ์ได้ตลอดเวลา</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Products Section (พื้นหลังโทนสว่าง Soft Cool Gray #F4F6FA) -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="section-header light-theme">
+        <span class="badge badge-violet">FEATURED GADGETS</span>
+        <h2>สินค้าแนะนำยอดนิยม</h2>
+        <p>อุปกรณ์เทคโนโลยีดีไซน์ล้ำสมัย ที่ช่วยให้ทุกวันของคุณสะดวกและสนุกยิ่งขึ้น</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product Card 1 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/product_01.jpg" alt="PIXEL HUB XX Series Smartphone">
+            <span class="product-tag">สินค้าขายดี</span>
+          </div>
+          <div class="product-info">
+            <h3>XX Series Pro Smartphone</h3>
+            <p class="product-desc">สมาร์ทโฟนกล้องระดับ HD คมชัดทุกมุมมอง หน้าจอสีสันสมจริง ตอบโจทย์ทั้งการทำงานและถ่ายภาพ</p>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="price-label">ราคาเริ่มต้น</span>
+                <span class="price-value">$799.99</span>
+              </div>
+              <button class="btn btn-primary btn-order" data-product="XX Series Pro Smartphone">สั่งซื้อสินค้า</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Card 2 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/product_02.jpg" alt="โปรโมชั่นสมาร์ทโฟนรุ่นใหม่ พร้อมชุดของแถม">
+            <span class="product-tag tag-promo">ลดสูงสุด 30%</span>
+          </div>
+          <div class="product-info">
+            <h3>New Gen Smartphone + Set ของแถม</h3>
+            <p class="product-desc">สมาร์ทโฟนรุ่นใหม่ล่าสุด พร้อมรับฟรี เคสกันกระแทก + ฟิล์มกันรอย + หูฟังคุณภาพ เมื่อซื้อครบ 10,000 บาท</p>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="price-label">ข้อเสนอพิเศษ</span>
+                <span class="price-value text-violet">ลด 30% ทุกรุ่น</span>
+              </div>
+              <button class="btn btn-primary btn-order" data-product="New Gen Smartphone + Set ของแถม">สั่งซื้อสินค้า</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Promotion Section -->
+  <section id="promotion" class="promotion-section">
+    <div class="container">
+      <div class="promo-box">
+        <div class="promo-image-col">
+          <img src="images/promotion.png" alt="PIXEL HUB Flash Sale ลดสูงสุด 50%" class="promo-img">
+        </div>
+        <div class="promo-content-col">
+          <span class="flash-badge">⚡ FLASH SALE ประจำเดือน</span>
+          <h2>ช้อปง่าย ได้ของไว <br><span class="highlight-yellow">ลดสูงสุด 50%</span></h2>
+          <p>ห้ามพลาด! ดีลพิเศษสำหรับอุปกรณ์เสริม หูฟังไร้สาย สมาร์ทวอทช์ และแล็ปท็อป จำนวนจำกัดเฉพาะช่วงเวลาโปรโมชั่นนี้เท่านั้น</p>
+
+          <!-- ตัวนับเวลาถอยหลัง -->
+          <div class="countdown-wrapper" id="countdown">
+            <div class="time-box">
+              <span id="days">02</span>
+              <small>วัน</small>
+            </div>
+            <div class="time-box">
+              <span id="hours">14</span>
+              <small>ชั่วโมง</small>
+            </div>
+            <div class="time-box">
+              <span id="minutes">45</span>
+              <small>นาที</small>
+            </div>
+            <div class="time-box">
+              <span id="seconds">30</span>
+              <small>วินาที</small>
+            </div>
+          </div>
+
+          <div class="promo-actions">
+            <button class="btn btn-primary btn-lg btn-order" data-product="สิทธิ์โปรโมชั่น Flash Sale ลดสูงสุด 50%">ช้อปเลย รับสิทธิ์ส่วนลด</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contact & Footer -->
+  <footer id="contact" class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="PIXEL HUB Logo" class="footer-logo">
+          <p>ศูนย์รวมอุปกรณ์เทคโนโลยีและ Gadget ครบวงจร ช่วยให้การทำงานและความบันเทิงของคุณสะดวกและลงตัวยิ่งขึ้น</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>เมนูลัด</h4>
+          <ul>
+            <li><a href="#home">หน้าแรก</a></li>
+            <li><a href="#features">จุดเด่นบริการ</a></li>
+            <li><a href="#products">สินค้าแนะนำ</a></li>
+            <li><a href="#promotion">โปรโมชั่น Flash Sale</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>ติดต่อเรา / สั่งซื้อออนไลน์</h4>
+          <p>📍 หน้าร้าน: 123 อาคารไอทีฮับ ชั้น 2 (เปิดทุกวัน 10:00 - 20:00 น.)</p>
+          <p>📞 โทร: 02-123-4567</p>
+          <p>💬 Line Official: @pixelhub</p>
+          <div class="footer-cta">
+            <button class="btn btn-primary btn-order" data-product="ติดต่อสอบถาม / สั่งซื้อผ่านแชท">ทักแชทสั่งซื้อทันที</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PIXEL HUB. All Rights Reserved. Tech - Gadget - Lifestyle.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal แจ้งเตือนเมื่อคลิกปุ่มสั่งซื้อ -->
+  <div class="modal-overlay" id="order-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <span class="badge badge-violet">PIXEL HUB ORDER</span>
+      <h3>สนใจสั่งซื้อสินค้า</h3>
+      <p id="modal-product-name" class="modal-product-text"></p>
+      <form id="quick-order-form" class="order-form">
+        <input type="text" placeholder="ชื่อ - นามสกุลของคุณ" required>
+        <input type="tel" placeholder="เบอร์โทรศัพท์ หรือ Line ID" required>
+        <button type="submit" class="btn btn-primary btn-full">ยืนยันให้เจ้าหน้าที่ติดต่อกลับ</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
